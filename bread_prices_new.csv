@@ -1,0 +1,80 @@
+platform,brand,name,weight,price,price_float,group,best_deal
+Blinkit,English,English Oven Zero maida 100% Atta/ Wheat Bread,400 g,₹55,55.0,0,True
+Blinkit,Harvest,Harvest Gold White Bread,350 g,₹30,30.0,1,True
+Blinkit,Harvest,Harvest Gold 100% Atta Whole Wheat Bread,450 g,₹60,60.0,2,True
+Blinkit,English,English Oven Brown Bread,400 g,₹55,55.0,3,True
+Blinkit,The,The Baker's Dozen Zero Maida Whole Wheat Country Sourdough Bread,330 g,₹136,136.0,4,True
+Blinkit,Harvest,Harvest Gold Hearty Brown Bread,400 g,₹55,55.0,1,False
+Blinkit,English,English Oven Milk Bread,400 g,₹50,50.0,5,True
+Blinkit,English,English Oven Zero Maida Multigrain Bread,400 g,₹70,70.0,0,False
+Blinkit,The,The Health Factory Super Fiber Wheat Bread,250 g,₹65,65.0,6,True
+Blinkit,The,The Health Factory Zero Maida Whole Wheat Bread,250 g,₹54,54.0,7,True
+Blinkit,Harvest,Harvest Gold Multigrain Bread,450 g,₹70,70.0,1,False
+Blinkit,Theobroma,Theobroma Zero Maida Whole Wheat Bread,350 g,₹62,62.0,11,False
+Blinkit,English,English Oven Premium White Bread,700 g,₹60,60.0,8,False
+Blinkit,The,The Health Factory Zero Maida Protein Bread,250 g,₹84,84.0,7,False
+Blinkit,The,The Health Factory Zero Maida Multigrain Bread,250 g,₹67,67.0,7,False
+Blinkit,Suchali's,Suchali's Artisan Bakehouse Country Sourdough,350 g,₹150,150.0,9,True
+Blinkit,The,The Health Factory Zero Maida Milk Bread,250 g,₹57,57.0,7,False
+Blinkit,Harvest,Harvest Gold Sandwich White Bread,450 g,₹40,40.0,1,False
+Blinkit,English,English Oven Sandwich White Bread,400 g,₹40,40.0,8,True
+Blinkit,Suchali's,Suchali's Artisan Bakehouse Olive & Rosemary Sourdough,420 g,₹220,220.0,9,False
+Blinkit,Bonn,Bonn High Fibre Brown Bread,400 g,₹53,53.0,10,True
+Blinkit,Theobroma,Theobroma Zero Maida Whole Wheat Bread (250 g),250 g,₹53,53.0,11,True
+Blinkit,Suchali's,Suchali's Artisan Bakehouse Buttercrust Milk Bread,470 g,₹200,200.0,12,True
+Blinkit,Harvest,Harvest Gold 100% Whole Wheat Bread (Zero Maida),450 g,₹60,60.0,2,False
+Zepto,Britannia,Britannia Milk Slice White Bread,1 pack (400 g),₹55,55.0,13,True
+Zepto,The,The Health Factory Zero Maida 100% Whole Wheat Bread | Clean Label - Not Brown,1 pack (350 g),₹57,57.0,14,False
+Zepto,The,The Health Factory Zero Maida Bread - 100% Whole Wheat,1 pack (250 g),₹54,54.0,11,False
+Zepto,The,The Health Factory Zero Maida Milk Bread | Clean Label - Not Brown,1 pack (250 g),₹54,54.0,14,True
+Zepto,Modern,Modern Milk Plus Bread,1 pack (350 g),₹50,50.0,15,False
+Zepto,Modern,"Modern 100% Whole Wheat Bread (Zero Maida, No trans fat)",1 pack (400 g),₹60,60.0,7,False
+Zepto,English,English Oven Zero Maida 100% Whole Wheat Bread,1 pack (400 g),₹60,60.0,0,False
+Zepto,Baker's,Baker's Loaf Zero Preservatives Whole Wheat Bread,1 pack (350 g),₹68,68.0,16,True
+Zepto,The,The Health Factory Zero Maida Multigrain Bread | Clean Label - Not Brown,1 pack (375 g),₹78,78.0,14,False
+Zepto,Modern,Modern Sandwich Supreme White Bread,1 pack (400 g),₹55,55.0,17,False
+Zepto,English,English Oven Milk Bread,1 pack (400 g),₹55,55.0,5,True
+Zepto,English,English Oven Zero Maida Multigrain Bread,1 pack (400 g),₹65,65.0,0,False
+Zepto,Protein,"Protein Chef 5 Super Foods Multigrain Brown Bread (Zero Maida, High Protein) Made with MP Sharbati",1 pack (270 g),₹69,69.0,18,True
+Zepto,The,The Health Factory Zero Maida Bread - 100% Whole Wheat,1 pack (250 g),₹54,54.0,11,False
+Zepto,English,English Oven Sandwich White Bread,1 pack (400 g),₹55,55.0,8,True
+Zepto,Baker's,Baker's Loaf Zero Preservatives Multigrain Bread,1 pack (350 g),₹77,77.0,16,False
+Zepto,Naturbaked,Naturbaked Zero Maida Whole Wheat Bread,1 pack (300 g),₹57,57.0,7,False
+Zepto,English,English Oven Premium White Bread,1 pack (350 g),₹45,45.0,8,False
+Zepto,Britannia,Britannia 100% Whole Wheat Bread (No Maida),1 pack (400 g),₹60,60.0,19,True
+Zepto,The,The Health Factory Zero Maida Protein Bread | Clean Label - Not Brown,1 pack (250 g),₹79,79.0,14,False
+Zepto,Protein,"Protein Chef Double Protein Bread (No Maida, Multigrain Brown Bread) - Made with MP Sharbati Wheat",1 pack (270 g),₹99,99.0,18,False
+Zepto,English,English Oven Zero Maida 100% Whole Wheat Bread,1 pack (400 g),₹60,60.0,0,False
+Zepto,The,The Health Factory Zero Maida Milk Bread | Clean Label - Not Brown,1 pack (250 g),₹54,54.0,14,True
+Zepto,The,The Health Factory Zero Maida Bombay Pav | Clean Label - Not Brown,1 pack (4 pcs),₹38,38.0,20,True
+Zepto,Modern,Modern Baker's Loaf: High Protein Bread,1 pack (350 g),₹81,81.0,21,True
+Zepto,Britannia,Britannia Vitarich Sandwich Premium White Bread,1 pack (400 g),₹55,55.0,22,True
+Zepto,Baker's,Baker's Loaf Zero Preservatives Multigrain Bread,1 pack (350 g),₹77,77.0,16,False
+Zepto,Brik,Brik Oven Artisinal Sourdough Bread,1 pack (400 g),₹108,108.0,23,True
+Zepto,Brik,Brik Oven Whole Wheat Sourdough Bread,1 pack (400 g),₹108,108.0,23,False
+Zepto,The,The Health Factory Zero Maida Multigrain Bread | Clean Label - Not Brown,1 pack (250 g),₹61,61.0,14,False
+BigBasket,Protein Chef,High Protein 5 Super Foods Bread,270 g,₹69,69.0,24,True
+BigBasket,Britannia,Whole Wheat Bread - No Maida,,₹55,55.0,11,False
+BigBasket,Brik Oven,Wholewheat Sourdough Bread,400 g,₹99,99.0,25,True
+BigBasket,The Health Factory,100% Whole Wheat Bread,250 g,₹54,54.0,26,False
+BigBasket,Protein Chef,High Protein Brown Bread,270 g,₹59,59.0,27,False
+BigBasket,Britannia,Bread - Breakfast slice,450 g,₹42,42.0,28,True
+BigBasket,The Health Factory,100% Whole Wheat Bread,350 g,₹60,60.0,26,False
+BigBasket,Brik Oven,Original Sourdough Bread,400 g,₹99,99.0,29,True
+BigBasket,Tasties,Whole Wheat Bread,400 g,₹45,45.0,26,True
+BigBasket,Lakeview,Korean Bun,240 g,₹152.1,152.1,30,True
+BigBasket,English Oven,Milk Bread,400 g - Pouch,₹50,50.0,15,False
+BigBasket,English Oven,100% Whole Wheat Bread,400 g,₹60,60.0,26,False
+BigBasket,MODERN,100% Whole Wheat Bread,400 g,₹55,55.0,26,False
+BigBasket,English Oven,Multigrain Bread,400 g,₹70,70.0,31,True
+BigBasket,English Oven,Sandwich Bread,400 g - Pouch,₹40,40.0,17,True
+BigBasket,Britannia,Milk Bread,400 g - Pouch,₹55,55.0,15,False
+BigBasket,Tasties,Milk Bread,400 g,₹49,49.0,15,False
+BigBasket,MODERN,Family Special Bread,400 g,₹36,36.0,32,True
+BigBasket,The Health Factory,Super Multigrain Bread,250 g,₹67,67.0,31,False
+BigBasket,MODERN,Multigrain Bread,400 g,₹45,45.0,31,True
+BigBasket,MODERN,Milk Plus Bread,350 g,₹42,42.0,15,True
+BigBasket,MODERN,Fruity Bread - Tasty Treat With Fruit Bits,200 g,₹20,20.0,33,True
+BigBasket,Tasties,Brown Bread,400 g,₹49,49.0,27,True
+BigBasket,Britannia,Brown Bread,400 g,₹38,38.0,27,True
+BigBasket,Nanda's,Mr. Bready Premium Milk Bread,400 g,₹55,55.0,34,True
